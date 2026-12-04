@@ -24,7 +24,6 @@ Models were evaluated using MAE, RMSE and R2.
 ## Project Structure
 - data/ = Dataset
 - notebooks/ = Jupyter Notebook with analysis and models
-- requirements.txt = Python libraries required
 
 ## Author
 Created by Harley Cooper as part of the CMP6202 Artificial Intelligence and Machine Learning coursework at Birmingham City University
